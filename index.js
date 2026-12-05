@@ -54,6 +54,7 @@ alias dg="npm run dev:codegen"
 alias ggr="git checkout master && git pull"
 alias ggm="git checkout main && git pull"
 alias ggd="git checkout dev && git pull"
+alias ggs="git checkout staging && git pull"
 `
 
 const zshrcPath = path.resolve(process.env.HOME, '.zshrc')
